@@ -2,7 +2,7 @@ import dotenv from "dotenv";
 dotenv.config();
 import express from "express";
 import mongoose from "mongoose";
-import OpenAI from "openai";
+//import OpenAI from "openai";
 import { config, uploader } from "cloudinary";
 //import {config,uploader} from "cloudinary";
 const app = express();
@@ -30,9 +30,9 @@ const gallerySchema = new mongoose.Schema(
 const Gallery = mongoose.model("Gallery", gallerySchema);
 
 //!Configure openai
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
+//const openai = new OpenAI({
+//  apiKey: process.env.OPENAI_API_KEY,
+//});
 
 //!Cloudinary
 config({
